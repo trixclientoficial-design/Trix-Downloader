@@ -1,5 +1,4 @@
-# Publica o instalador leve do Trix Client (Trix-Client-Setup.exe) como release desta página.
-# O arquivo vem do servidor de atualizações do Trix Client: Actions → Publicar instalador → Run workflow.
+
 name: Publicar instalador
 on:
   workflow_dispatch:
